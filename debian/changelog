@@ -1,10 +1,41 @@
-linux-signed-amd64 (5.10.46+4~bpo10+1) buster-backports; urgency=medium
+linux-signed-amd64 (5.10.46+5) bullseye-security; urgency=high
 
-  * Sign kernel from linux 5.10.46-4~bpo10+1
+  * Sign kernel from linux 5.10.46-5
 
-  * Rebuild for buster-backports.
+  * virtio_console: Assure used length from device is limited (CVE-2021-38160)
+  * NFSv4: Initialise connection to the server in nfs4_alloc_client()
+    (CVE-2021-38199)
+  * tracing: Fix bug in rb_per_cpu_empty() that might cause deadloop.
+    (CVE-2021-3679)
+  * [poewrpc*] KVM: PPC: Book3S: Fix H_RTAS rets buffer overflow
+    (CVE-2021-37576)
+  * ovl: prevent private clone if bind mount is not allowed (CVE-2021-3732)
+  * [x86] KVM: nSVM: avoid picking up unsupported bits from L2 in int_ctl
+    (CVE-2021-3653)
+  * [x86] KVM: nSVM: always intercept VMLOAD/VMSAVE when nested (CVE-2021-3656)
+  * bpf: Fix integer overflow involving bucket_size (CVE-2021-38166)
+  * ath: Use safer key clearing with key cache entries (CVE-2020-3702)
+  * ath9k: Clear key cache explicitly on disabling hardware (CVE-2020-3702)
+  * ath: Export ath_hw_keysetmac() (CVE-2020-3702)
+  * ath: Modify ath_key_delete() to not need full key entry (CVE-2020-3702)
+  * ath9k: Postpone key cache entry deletion for TXQ frames reference it
+    (CVE-2020-3702)
+  * btrfs: fix NULL pointer dereference when deleting device by invalid id
+    (CVE-2021-3739)
+  * net: qrtr: fix another OOB Read in qrtr_endpoint_post (CVE-2021-3743)
+  * vt_kdsetmode: extend console locking (CVE-2021-3753)
+  * ext4: fix race writing to an inline_data file while its xattrs are changing
+    (CVE-2021-40490)
+  * dccp: don't duplicate ccid when cloning dccp sock (CVE-2020-16119)
+  * io_uring: ensure symmetry in handling iter types in loop_rw_iter()
+    (CVE-2021-41073)
+  * netfilter: nftables: avoid potential overflows on 32bit arches
+  * netfilter: nf_tables: initialize set before expression setup
+    (Closes: #993978)
+  * netfilter: nftables: clone set element expression template
+  * bnx2x: Fix enabling network interfaces without VFs (Closes: #993948)
 
- -- Salvatore Bonaccorso <carnil@debian.org>  Sat, 07 Aug 2021 08:00:09 +0200
+ -- Salvatore Bonaccorso <carnil@debian.org>  Thu, 23 Sep 2021 22:35:21 +0200
 
 linux (5.10.46-4) unstable; urgency=medium
 
@@ -23,12 +54,6 @@ linux (5.10.46-4) unstable; urgency=medium
 
  -- Salvatore Bonaccorso <carnil@debian.org>  Tue, 03 Aug 2021 07:50:50 +0200
 
-linux (5.10.46-3~bpo10+1) buster-backports; urgency=medium
-
-  * Rebuild for buster-backports.
-
- -- Salvatore Bonaccorso <carnil@debian.org>  Tue, 03 Aug 2021 19:25:51 +0200
-
 linux (5.10.46-3) unstable; urgency=medium
 
   * [armhf] Add mdio-aspeed to nic-modules.
@@ -46,13 +71,6 @@ linux (5.10.46-3) unstable; urgency=medium
   * sctp: fix return value check in __sctp_rcv_asconf_lookup
 
  -- Salvatore Bonaccorso <carnil@debian.org>  Wed, 28 Jul 2021 07:55:40 +0200
-
-linux (5.10.46-2~bpo10+1) buster-backports; urgency=medium
-
-  * Rebuild for buster-backports:
-  - Change ABI number to 0.bpo.8
-
- -- Salvatore Bonaccorso <carnil@debian.org>  Thu, 22 Jul 2021 16:33:03 +0200
 
 linux (5.10.46-2) unstable; urgency=medium
 
@@ -691,13 +709,6 @@ linux (5.10.46-1) unstable; urgency=medium
     (Closes: #982270)
 
  -- Salvatore Bonaccorso <carnil@debian.org>  Thu, 24 Jun 2021 14:11:37 +0200
-
-linux (5.10.40-1~bpo10+1) buster-backports; urgency=medium
-
-  * Rebuild for buster-backports:
-    - Change ABI number to 0.bpo.7
-
- -- Salvatore Bonaccorso <carnil@debian.org>  Fri, 04 Jun 2021 08:23:56 +0200
 
 linux (5.10.40-1) unstable; urgency=medium
 
@@ -2536,15 +2547,6 @@ linux (5.10.26-1) unstable; urgency=medium
 
  -- Salvatore Bonaccorso <carnil@debian.org>  Sat, 27 Mar 2021 15:14:11 +0100
 
-linux (5.10.24-1~bpo10+1) buster-backports; urgency=medium
-
-  * Rebuild for buster-backports:
-    - Change ABI number to 0.bpo.5
-    - [x86] efi: Enable EFI_VARS as built-in for compatibility with buster's
-      fwupdate
-
- -- Ben Hutchings <benh@debian.org>  Mon, 29 Mar 2021 17:12:21 +0200
-
 linux (5.10.24-1) unstable; urgency=medium
 
   * New upstream stable update:
@@ -3449,13 +3451,6 @@ linux (5.10.24-1) unstable; urgency=medium
 
  -- Salvatore Bonaccorso <carnil@debian.org>  Fri, 19 Mar 2021 19:20:52 +0100
 
-linux (5.10.19-1~bpo10+1) buster-backports; urgency=medium
-
-  * Rebuild for buster-backports:
-    - Change ABI number to 0.bpo.4
-
- -- Salvatore Bonaccorso <carnil@debian.org>  Sat, 13 Mar 2021 14:10:52 +0100
-
 linux (5.10.19-1) unstable; urgency=medium
 
   * New upstream stable update:
@@ -3824,13 +3819,6 @@ linux (5.10.19-1) unstable; urgency=medium
     by explicitly setting CONFIG_LSM to include all other LSMs but not bpf.
 
  -- Salvatore Bonaccorso <carnil@debian.org>  Tue, 02 Mar 2021 17:49:25 +0100
-
-linux (5.10.13-1~bpo10+1) buster-backports; urgency=medium
-
-  * Rebuild for buster-backports:
-    - Change ABI number to 0.bpo.3
-
- -- Salvatore Bonaccorso <carnil@debian.org>  Thu, 11 Feb 2021 17:48:29 +0100
 
 linux (5.10.13-1) unstable; urgency=medium
 
@@ -5424,13 +5412,6 @@ linux (5.10~rc4-1~exp1) experimental; urgency=medium
 
  -- Ben Hutchings <benh@debian.org>  Thu, 19 Nov 2020 12:58:26 +0000
 
-linux (5.9.15-1~bpo10+1) buster-backports; urgency=medium
-
-  * Rebuild for buster-backports:
-    - Change ABI number to 0.bpo.5
-
- -- Ben Hutchings <benh@debian.org>  Thu, 31 Dec 2020 16:19:16 +0100
-
 linux (5.9.15-1) unstable; urgency=medium
 
   * New upstream stable update:
@@ -6385,13 +6366,6 @@ linux (5.9.9-1) unstable; urgency=medium
   * Bump ABI to 3
 
  -- Salvatore Bonaccorso <carnil@debian.org>  Thu, 19 Nov 2020 08:19:18 +0100
-
-linux (5.9.6-1~bpo10+1) buster-backports; urgency=medium
-
-  * Rebuild for buster-backports:
-    - Change ABI number to 0.bpo.2
-
- -- Ben Hutchings <benh@debian.org>  Thu, 19 Nov 2020 20:40:19 +0000
 
 linux (5.9.6-1) unstable; urgency=medium
 
@@ -7877,14 +7851,6 @@ linux (5.8.14-1) unstable; urgency=medium
 
  -- Salvatore Bonaccorso <carnil@debian.org>  Sat, 10 Oct 2020 21:40:31 +0200
 
-linux (5.8.10-1~bpo10+1) buster-backports; urgency=medium
-
-  * Rebuild for buster-backports:
-    - Change ABI number to 0.bpo.2
-    - linux-libc-dev: Re-add "Provides: linux-kernel-headers"
-
- -- Ben Hutchings <benh@debian.org>  Sat, 26 Sep 2020 18:31:54 +0100
-
 linux (5.8.10-1) unstable; urgency=medium
 
   * New upstream stable update:
@@ -9095,13 +9061,6 @@ linux (5.7.17-1) unstable; urgency=medium
 
  -- Salvatore Bonaccorso <carnil@debian.org>  Sun, 23 Aug 2020 15:44:14 +0200
 
-linux (5.7.10-1~bpo10+1) buster-backports; urgency=medium
-
-  * Rebuild for buster-backports:
-    - Change ABI number to 0.bpo.2
-
- -- Ben Hutchings <benh@debian.org>  Thu, 30 Jul 2020 20:11:35 +0100
-
 linux (5.7.10-1) unstable; urgency=medium
 
   * New upstream stable update:
@@ -9902,13 +9861,6 @@ linux (5.7~rc5-1~exp1) experimental; urgency=medium
   * Update "tools/perf: pmu-events: Fix reproducibility" for 5.7
 
  -- Ben Hutchings <benh@debian.org>  Sun, 10 May 2020 23:42:53 +0100
-
-linux (5.6.14-2~bpo10+1) buster-backports; urgency=medium
-
-  * Rebuild for buster-backports:
-    - Change ABI number to 0.bpo.2
-
- -- Ben Hutchings <benh@debian.org>  Wed, 10 Jun 2020 00:55:37 +0100
 
 linux (5.6.14-2) unstable; urgency=medium
 
@@ -10717,13 +10669,6 @@ linux (5.6.4-1~exp1) experimental; urgency=medium
 
  -- Ben Hutchings <benh@debian.org>  Fri, 17 Apr 2020 01:26:42 +0100
 
-linux (5.5.17-1~bpo10+1) buster-backports; urgency=medium
-
-  * Rebuild for buster-backports:
-    - Change ABI number to 0.bpo.2
-
- -- Ben Hutchings <benh@debian.org>  Thu, 23 Apr 2020 16:15:09 +0100
-
 linux (5.5.17-1) unstable; urgency=medium
 
   * New upstream stable update:
@@ -11174,13 +11119,6 @@ linux (5.5~rc5-1~exp1) experimental; urgency=medium
   * linux-kbuild: Add new file to Makefile for kconfig
 
  -- Ben Hutchings <ben@decadent.org.uk>  Mon, 06 Jan 2020 04:26:45 +0000
-
-linux (5.4.19-1~bpo10+1) buster-backports; urgency=medium
-
-  * Rebuild for buster-backports:
-    - Change ABI number to 0.bpo.4
-
- -- Ben Hutchings <ben@decadent.org.uk>  Mon, 09 Mar 2020 00:28:14 +0000
 
 linux (5.4.19-1) unstable; urgency=medium
 
@@ -11999,13 +11937,6 @@ linux (5.4.19-1) unstable; urgency=medium
 
  -- Salvatore Bonaccorso <carnil@debian.org>  Thu, 13 Feb 2020 06:14:49 +0100
 
-linux (5.4.13-1~bpo10+1) buster-backports; urgency=medium
-
-  * Rebuild for buster-backports:
-    - Change ABI number to 0.bpo.3
-
- -- Ben Hutchings <ben@decadent.org.uk>  Fri, 07 Feb 2020 15:17:10 +0000
-
 linux (5.4.13-1) unstable; urgency=medium
 
   * New upstream stable update:
@@ -12539,13 +12470,6 @@ linux (5.4.13-1) unstable; urgency=medium
   * f2fs: Fix crypto softdep: it uses crc32, not crc32c
 
  -- Salvatore Bonaccorso <carnil@debian.org>  Sun, 19 Jan 2020 10:22:58 +0100
-
-linux (5.4.8-1~bpo10+1) buster-backports; urgency=medium
-
-  * Rebuild for buster-backports:
-    - Change ABI number to 0.bpo.2
-
- -- Ben Hutchings <ben@decadent.org.uk>  Tue, 07 Jan 2020 15:51:13 +0000
 
 linux (5.4.8-1) unstable; urgency=medium
 
@@ -14216,14 +14140,6 @@ linux (5.3.9-3) unstable; urgency=medium
 
  -- Ben Hutchings <ben@decadent.org.uk>  Tue, 19 Nov 2019 01:43:33 +0000
 
-linux (5.3.9-2~bpo10+1) buster-backports; urgency=medium
-
-  * Rebuild for buster-backports:
-    - Change ABI number to 0.bpo.2
-    - Revert "Compile with gcc-9 on all architectures"
-
- -- Ben Hutchings <ben@decadent.org.uk>  Wed, 13 Nov 2019 04:11:51 +0000
-
 linux (5.3.9-2) unstable; urgency=medium
 
   * [x86] Add mitigation for TSX Asynchronous Abort (CVE-2019-11135):
@@ -14786,13 +14702,6 @@ linux (5.3~rc5-1~exp1) experimental; urgency=medium
   * [armhf] Add camera, EC and battery drivers for OLPC XO-1.75 laptop.
 
  -- Ben Hutchings <ben@decadent.org.uk>  Sat, 24 Aug 2019 19:07:56 +0100
-
-linux (5.2.17-1~bpo10+1) buster-backports; urgency=medium
-
-  * Rebuild for buster-backports:
-    - Change ABI number to 0.bpo.3
-
- -- Ben Hutchings <ben@decadent.org.uk>  Mon, 30 Sep 2019 16:38:54 +0100
 
 linux (5.2.17-1) unstable; urgency=medium
 
@@ -15562,13 +15471,6 @@ linux (5.2.17-1) unstable; urgency=medium
   * Bump ABI to 3
 
  -- Salvatore Bonaccorso <carnil@debian.org>  Thu, 26 Sep 2019 14:19:06 +0200
-
-linux (5.2.9-2~bpo10+1) buster-backports; urgency=medium
-
-  * Rebuild for buster-backports:
-    - Change ABI number to 0.bpo.2
-
- -- Ben Hutchings <ben@decadent.org.uk>  Sun, 25 Aug 2019 18:28:10 +0100
 
 linux (5.2.9-2) unstable; urgency=medium
 
