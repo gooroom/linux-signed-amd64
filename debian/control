@@ -4,7 +4,7 @@ Priority: optional
 Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
 Uploaders: Bastian Blank <waldi@debian.org>, maximilian attems <maks@debian.org>, Ben Hutchings <benh@debian.org>, Salvatore Bonaccorso <carnil@debian.org>
 Standards-Version: 4.2.0
-Build-Depends: debhelper-compat (= 12), rsync, sbsigntool [amd64 arm64 i386], kernel-wedge (>= 2.102~), linux-kbuild-5.10, linux-support-5.10.0-8 (= 5.10.46-5), linux-image-5.10.0-8-amd64-unsigned (= 5.10.46-5) [amd64], linux-image-5.10.0-8-cloud-amd64-unsigned (= 5.10.46-5) [amd64], linux-image-5.10.0-8-rt-amd64-unsigned (= 5.10.46-5) [amd64]
+Build-Depends: debhelper-compat (= 12), rsync, sbsigntool [amd64 arm64 i386], kernel-wedge (>= 2.102~), linux-kbuild-5.10, linux-support-5.10.0-8 (= 5.10.46-5+grm3u1), linux-image-5.10.0-8-amd64-unsigned (= 5.10.46-5+grm3u1) [amd64], linux-image-5.10.0-8-cloud-amd64-unsigned (= 5.10.46-5+grm3u1) [amd64], linux-image-5.10.0-8-rt-amd64-unsigned (= 5.10.46-5+grm3u1) [amd64]
 Homepage: https://www.kernel.org/
 Rules-Requires-Root: no
 Vcs-Browser: https://salsa.debian.org/kernel-team/linux
@@ -592,7 +592,7 @@ Package-Type: udeb
 
 Package: linux-image-5.10.0-8-amd64
 Architecture: amd64
-Depends: ${unsigned:Depends}, ${misc:Depends}
+Depends: ${misc:Depends}
 Recommends: ${unsigned:Recommends}
 Suggests: ${unsigned:Suggests}
 Replaces: linux-image-5.10.0-8-amd64-unsigned
@@ -621,7 +621,7 @@ Description: Header files for Linux amd64 configuration (meta-package)
 
 Package: linux-image-5.10.0-8-cloud-amd64
 Architecture: amd64
-Depends: ${unsigned:Depends}, ${misc:Depends}
+Depends: ${misc:Depends}
 Recommends: ${unsigned:Recommends}
 Suggests: ${unsigned:Suggests}
 Replaces: linux-image-5.10.0-8-cloud-amd64-unsigned
@@ -650,7 +650,7 @@ Description: Header files for Linux cloud-amd64 configuration (meta-package)
 
 Package: linux-image-5.10.0-8-rt-amd64
 Architecture: amd64
-Depends: ${unsigned:Depends}, ${misc:Depends}
+Depends: ${misc:Depends}
 Recommends: ${unsigned:Recommends}
 Suggests: ${unsigned:Suggests}
 Replaces: linux-image-5.10.0-8-rt-amd64-unsigned
