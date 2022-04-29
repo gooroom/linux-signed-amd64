@@ -6,7 +6,7 @@ build-indep:
 
 install-signed: DH_OPTIONS = -p$(PACKAGE_NAME)
 install-signed: KERNEL_VERSION = $(ABINAME)$(LOCALVERSION)
-install-signed: IMAGE_PACKAGE_NAME = linux-image-$(KERNEL_VERSION)
+install-signed: IMAGE_PACKAGE_NAME = linux-image-$(KERNEL_VERSION)-unsigned
 install-signed: PACKAGE_DIR = debian/$(PACKAGE_NAME)
 install-signed: SIGNATURE_DIR = debian/signatures/$(IMAGE_PACKAGE_NAME)
 install-signed:
