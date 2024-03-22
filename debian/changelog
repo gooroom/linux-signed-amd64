@@ -1,3 +1,9 @@
+linux-signed-amd64 (6.1.69+1+grm4u2) gooroom-4.0; urgency=high
+
+  * Released 6.1.69+1+grm4u2
+
+ -- jongkyung.woo <jkwoo@gooroom.kr>  Fri, 22 Mar 2024 09:37:04 +0900
+
 linux-signed-amd64 (6.1.69+1) bookworm-security; urgency=high
 
   * Sign kernel from linux 6.1.69-1
