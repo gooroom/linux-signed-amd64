@@ -1,3 +1,9 @@
+linux-signed-amd64 (6.1.99+1+grm4u1+dev01) gooroom-4.0; urgency=high
+
+  * Released 6.1.99+1+grm4u1+dev01
+
+ -- jongkyung.woo <jkwoo@gooroom.kr>  Fri, 7 Mar 2025 19:00:34 +0900
+
 linux-signed-amd64 (6.1.99+1+grm4u1) gooroom-4.0; urgency=high
 
   * Released 6.1.99+1+grm4u1
