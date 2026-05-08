@@ -1,3 +1,9 @@
+linux-signed-amd64 (6.12.86+1+grm5u1) gooroom-5.0; urgency=medium
+
+  * Sign kernel from linux 6.12.86-1+grm5u1 (stable-sec base + 13th IMA fix).
+
+ -- jongkyung.woo <jkwoo@gooroom.kr>  Fri, 08 May 2026 19:00:00 +0900
+
 linux-signed-amd64 (6.12.69+1+grm5u1) gooroom-5.0; urgency=medium
 
   * local package: Release for gooroom-5.0
