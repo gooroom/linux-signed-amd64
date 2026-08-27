@@ -1,6 +1,6 @@
 #!/bin/sh -e
 
-version=6.12.86+grm5-rt-amd64
+version=6.12.94+grm5-amd64
 image_path=/boot/vmlinuz-$version
 
 rm -f /lib/modules/$version/.fresh-install
