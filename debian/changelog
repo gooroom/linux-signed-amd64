@@ -1,3 +1,9 @@
+linux-signed-amd64 (6.12.107+1+grm5u1) gooroom-5.0; urgency=medium
+
+  * Sign kernel from linux 6.12.107-1+grm5u1.
+
+ -- jongkyung.woo <jkwoo@gooroom.kr>  Fri, 04 Sep 2026 07:53:04 +0900
+
 linux-signed-amd64 (6.12.94+1+grm5u1) gooroom-5.0; urgency=medium
 
   * Sign kernel from linux 6.12.94-1+grm5u1.
