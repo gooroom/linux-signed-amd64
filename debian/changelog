@@ -1,3 +1,10 @@
+linux-signed-amd64 (6.1.187+1+grm4u2) gooroom-4.0; urgency=medium
+
+  * Sign kernel from linux 6.1.187-1+grm4u2 (IMA keyring not restricted to the
+    Gooroom CA so that organizations can enroll their own key).
+
+ -- jongkyung.woo <jkwoo@gooroom.kr>  Sat, 17 Oct 2026 06:00:29 +0900
+
 linux-signed-amd64 (6.1.187+1+grm4u1) gooroom-4.0; urgency=high
 
   * Released 6.1.187+1+grm4u1 (6.1.0-53)
