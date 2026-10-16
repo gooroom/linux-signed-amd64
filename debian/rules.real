@@ -8,7 +8,7 @@ export DH_OPTIONS
 
 export DEB_RULES_REQUIRES_ROOT ?= no
 
-GENCONTROL_ARGS := -v6.12.111-1+grm5u1
+GENCONTROL_ARGS := -v6.12.111-1+grm5u2
 BUILDDEB_ARGS := -Zxz $(if $(filter pkg.linux.quick,$(DEB_BUILD_PROFILES)),-z0)
 
 stamp = [ -d $(dir $@) ] || mkdir $(dir $@); touch $@
@@ -63,6 +63,9 @@ $(STAMPS_DIR)/install_$(ARCH)_$(FEATURESET)_$(FLAVOUR):
 	mkdir -p $(INSTALL_DIR)/boot
 	rsync -a $(patsubst %,/boot/%-$(REAL_VERSION),config System.map $(IMAGE_INSTALL_STEM)) \
 		$(INSTALL_DIR)/boot/
+# Debian 키 서명은 우리 체인이 아니다 — debian/signatures/ 는 비어 있고, 실제 Secure Boot
+# 서명은 gooroom-boot-protector 가 자체 키로, IMA 서명은 IMA VM 의 mksig 가 붙인다.
+# 옛 판(7.0.4)과 같은 처리 — 없으면 건너뛴다.
 	-sbattach --attach $(SIGNATURE_DIR)/boot/vmlinuz-$(REAL_VERSION).sig \
 		$(INSTALL_DIR)/boot/vmlinuz-$(REAL_VERSION) || true
 	mkdir -p $(INSTALL_DIR)/lib/modules/$(REAL_VERSION)
