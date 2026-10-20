@@ -1,6 +1,6 @@
 #!/bin/sh -e
 
-version=6.1.0-53-amd64
+version=6.1.0-54-cloud-amd64
 image_path=/boot/vmlinuz-$version
 
 if [ "$1" = abort-upgrade ]; then
