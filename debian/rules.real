@@ -8,7 +8,7 @@ export DH_OPTIONS
 
 export DEB_RULES_REQUIRES_ROOT ?= no
 
-GENCONTROL_ARGS := -v6.12.113-1+grm5u1
+GENCONTROL_ARGS := -v6.12.117-1+grm5u1
 BUILDDEB_ARGS := -Zxz $(if $(filter pkg.linux.quick,$(DEB_BUILD_PROFILES)),-z0)
 
 stamp = [ -d $(dir $@) ] || mkdir $(dir $@); touch $@

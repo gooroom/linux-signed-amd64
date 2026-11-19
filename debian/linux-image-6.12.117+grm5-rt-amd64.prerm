@@ -1,6 +1,6 @@
 #!/bin/sh -e
 
-version=6.12.113+grm5-rt-amd64
+version=6.12.117+grm5-rt-amd64
 image_path=/boot/vmlinuz-$version
 
 if [ "$1" != remove ]; then
